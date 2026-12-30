@@ -96,6 +96,10 @@ It can't check anything outside OBS, such as a virtual mixer that sends your hea
 
 Close OBS and delete the folder `C:\ProgramData\obs-studio\plugins\mute-alarm`.
 
+## Made with AI
+
+The code, tests, documentation and warning sound were made with Claude, an AI coding tool by Anthropic. The project's owner decided what the plugin should do and tried it in their own OBS setup. Found a problem? Please [open an issue](https://github.com/hyrax0740/mute-alarm/issues).
+
 ## Licence
 
 Free and open source under GPL-2.0-or-later, like OBS Studio. See [LICENSE](LICENSE). The included `alarm.mp3` was made for this project and has the same licence.
