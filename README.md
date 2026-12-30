@@ -1,15 +1,15 @@
-# Mute Alarm for OBS Studio
+# Mute Alarm
 
 Talking while your mic is muted? Mute Alarm plays a sound in your headset, like the warnings in Teams and Discord.
 
-It is one small OBS plugin. There is no extra program to run and no account, and it doesn't use the internet. It never saves or sends anything you say.
+It is one small plugin for OBS Studio, made by a streamer. It is not part of OBS Studio and not affiliated with the OBS Project. There is no extra program to run and no account, and it doesn't use the internet. It never saves or sends anything you say.
 
 **You need:** Windows and OBS Studio 33.0 or newer (64-bit).
 
 ## Install
 
 1. Close OBS.
-2. Download `mute-alarm-0.1.1-windows-x64.zip` from the [latest release](https://github.com/hyrax0740/obs-mute-alarm/releases/latest), right-click it and choose **Extract All**. Inside the new folder is one called `mute-alarm`.
+2. Download `mute-alarm-0.1.1-windows-x64.zip` from the [latest release](https://github.com/hyrax0740/mute-alarm/releases/latest), right-click it and choose **Extract All**. Inside the new folder is one called `mute-alarm`.
 3. Press **Windows key + R**, paste `C:\ProgramData\obs-studio` and press Enter.
 4. Open the `plugins` folder there. If there isn't one, create it.
 5. Copy that `mute-alarm` folder into `plugins`.
