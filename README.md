@@ -2,7 +2,7 @@
 
 Talking while your mic is muted? Mute Alarm plays a sound in your headset, like the warnings in Teams and Discord.
 
-It is one small plugin for OBS Studio, made by a streamer. It is not part of OBS Studio and not affiliated with the OBS Project. There is no extra program to run and no account, and it doesn't use the internet. It never saves or sends anything you say.
+It is one small plugin for OBS Studio. It is not part of OBS Studio and not affiliated with the OBS Project. There is no extra program to run and no account, and it doesn't use the internet. It never saves or sends anything you say.
 
 **You need:** Windows and OBS Studio 33.0 or newer (64-bit).
 
